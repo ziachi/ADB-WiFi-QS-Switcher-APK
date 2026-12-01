@@ -1,0 +1,8 @@
+build/
+*.idsig
+*.keystore
+debug.keystore
+.idea/
+*.iml
+local.properties
+*.log
